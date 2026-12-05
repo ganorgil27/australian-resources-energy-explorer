@@ -16,3 +16,6 @@ data/raw/*.xlsx
 assets/
 scripts/svg_to_geojson.py
 
+# Screen recordings
+*.mov
+

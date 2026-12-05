@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Explore operating mines by state and commodity",
+                    "value": "Explore operating mine sites by state and commodity group",
                     "textStyle": {
                       "fontSize": "14pt",
                       "color": "#5f6b6d"

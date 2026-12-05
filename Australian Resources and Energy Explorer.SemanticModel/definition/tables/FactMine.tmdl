@@ -50,6 +50,77 @@ table FactMine
 		formatString: 0
 		lineageTag: b0cad1b1-7996-4c0f-86cf-5922f52bb49d
 
+	measure 'Selected Mine Share %' =
+			
+			VAR SelectedMines =
+			    [Operating Mines]
+			VAR AllMines =
+			    CALCULATE(
+			        [Operating Mines],
+			        REMOVEFILTERS()
+			    )
+			RETURN
+			    DIVIDE(
+			        SelectedMines,
+			        AllMines,
+			        0
+			    )
+		formatString: 0%;-0%;0%
+		lineageTag: 14dd2011-6751-4804-ac10-9f302bc855f0
+
+	measure 'Top 3 Commodity Share %' =
+			
+			VAR AvailableCommodities =
+			    ALLSELECTED(
+			        DimCommodity[CommodityName]
+			    )
+			VAR TopThreeCommodities =
+			    TOPN(
+			        3,
+			        AvailableCommodities,
+			        [Operating Mines],
+			        DESC
+			    )
+			VAR TopThreeMines =
+			    SUMX(
+			        TopThreeCommodities,
+			        CALCULATE([Operating Mines])
+			    )
+			VAR MinesInCurrentSelection =
+			    [Operating Mines]
+			RETURN
+			    DIVIDE(
+			        TopThreeMines,
+			        MinesInCurrentSelection,
+			        0
+			    )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: a373fc30-7a42-40c7-8e67-7f99400e0e52
+
+	measure 'Region Coal Share %' =
+			
+			VAR CoalMinesInSelectedRegion =
+			    CALCULATE(
+			        [Operating Mines],
+			        REMOVEFILTERS(DimCommodity),
+			        DimCommodity[CommodityName] = "Coal"
+			    )
+			VAR CoalMinesInAllRegions =
+			    CALCULATE(
+			        [Operating Mines],
+			        REMOVEFILTERS(DimRegion),
+			        REMOVEFILTERS(DimCommodity),
+			        DimCommodity[CommodityName] = "Coal"
+			    )
+			RETURN
+			    DIVIDE(
+			        CoalMinesInSelectedRegion,
+			        CoalMinesInAllRegions,
+			        0
+			    )
+		formatString: 0%;-0%;0%
+		lineageTag: e81b953a-2a74-4f96-b23a-1282fdc121af
+
 	column MineKey
 		dataType: int64
 		formatString: 0
