@@ -42,46 +42,6 @@
               "objects": {}
             }
           },
-          "e12361e10e0001d4cdd1": {
-            "filters": {
-              "byExpr": [
-                {
-                  "name": "6a226b32208ee9118350",
-                  "type": "Advanced",
-                  "expression": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "FactMine"
-                        }
-                      },
-                      "Property": "Commodities Selected"
-                    }
-                  },
-                  "howCreated": 0
-                }
-              ]
-            },
-            "singleVisual": {
-              "visualType": "cardVisual",
-              "objects": {},
-              "orderBy": [
-                {
-                  "Direction": 2,
-                  "Expression": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "FactMine"
-                        }
-                      },
-                      "Property": "Commodities Selected"
-                    }
-                  }
-                }
-              ]
-            }
-          },
           "05c07ccbd7499c600b0d": {
             "filters": {
               "byExpr": [

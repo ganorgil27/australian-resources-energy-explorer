@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "3a17043241604a71460c",
+  "position": {
+    "x": 1015.7837837837839,
+    "y": 1008.0000000000001,
+    "z": 11004,
+    "height": 27.243243243243246,
+    "width": 865.945945945946,
+    "tabOrder": 11004
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Count reflects mine site records in the source dataset. They do not measure production, reserves or economic value",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#5f6b6d"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

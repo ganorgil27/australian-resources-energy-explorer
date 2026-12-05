@@ -2593,9 +2593,399 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "fact_mine.selected_mine_share_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactMine",
+			          "ConceptualProperty": "Selected Mine Share %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "selected mine share %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "selected mine share percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "selected mine share pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Share of Australian mines": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact_mine.top_3_commodity_share_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactMine",
+			          "ConceptualProperty": "Top 3 Commodity Share %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top 3 commodity share %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "top 3 commodity share percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "top 3 commodity share pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "best 3 commodity share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "first 3 commodity share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "leading 3 commodity share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "maximum 3 commodity share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "peak 3 commodity share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "upper 3 commodity share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "Top 3 commodities by mine count": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact_mine.region_coal_share_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactMine",
+			          "ConceptualProperty": "Region Coal Share %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "region coal share %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "region coal share percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "region coal share pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "location coal share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.686
+			          }
+			        },
+			        {
+			          "province coal share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "area coal share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "district coal share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "section coal share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "zone coal share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "continent coal share %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "fact_mine_has_region_coal_share_": {
+			      "Binding": {
+			        "ConceptualEntity": "FactMine"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_mine": {
+			          "Target": {
+			            "Entity": "fact_mine"
+			          }
+			        },
+			        "fact_mine.region_coal_share_": {
+			          "Target": {
+			            "Entity": "fact_mine.region_coal_share_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_mine"
+			            },
+			            "Object": {
+			              "Role": "fact_mine.region_coal_share_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_mines_have_region_coal_share_"
+			        }
+			      ]
+			    },
+			    "fact_mine_has_top_3_commodity_share_": {
+			      "Binding": {
+			        "ConceptualEntity": "FactMine"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_mine": {
+			          "Target": {
+			            "Entity": "fact_mine"
+			          }
+			        },
+			        "fact_mine.top_3_commodity_share_": {
+			          "Target": {
+			            "Entity": "fact_mine.top_3_commodity_share_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_mine"
+			            },
+			            "Object": {
+			              "Role": "fact_mine.top_3_commodity_share_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_mines_have_top_3_commodity_share_"
+			        }
+			      ]
+			    },
+			    "dim_commodity_has_fact_mine_top_3_commodity_share_": {
+			      "Binding": {
+			        "ConceptualEntity": "DimCommodity"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_commodity": {
+			          "Target": {
+			            "Entity": "dim_commodity"
+			          }
+			        },
+			        "fact_mine.top_3_commodity_share_": {
+			          "Target": {
+			            "Entity": "fact_mine.top_3_commodity_share_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_commodity"
+			            },
+			            "Object": {
+			              "Role": "fact_mine.top_3_commodity_share_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_commodities_have_top_3_commodity_share_"
+			        }
+			      ]
+			    },
+			    "fact_mine_has_selected_mine_share_": {
+			      "Binding": {
+			        "ConceptualEntity": "FactMine"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_mine": {
+			          "Target": {
+			            "Entity": "fact_mine"
+			          }
+			        },
+			        "fact_mine.selected_mine_share_": {
+			          "Target": {
+			            "Entity": "fact_mine.selected_mine_share_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_mine"
+			            },
+			            "Object": {
+			              "Role": "fact_mine.selected_mine_share_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_mines_have_selected_mine_share_"
+			        }
+			      ]
+			    },
 			    "dim_region_has_selected_region_label": {
 			      "Binding": {
 			        "ConceptualEntity": "DimRegion"

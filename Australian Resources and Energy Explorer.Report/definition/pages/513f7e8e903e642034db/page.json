@@ -107,11 +107,6 @@
       "type": "DataFilter"
     },
     {
-      "source": "e2c09337902746b38ace",
-      "target": "e12361e10e0001d4cdd1",
-      "type": "DataFilter"
-    },
-    {
       "source": "f23c51b4029e1692a3a5",
       "target": "e2c09337902746b38ace",
       "type": "DataFilter"
@@ -129,16 +124,6 @@
     {
       "source": "f23c51b4029e1692a3a5",
       "target": "769f24bb29910c03dd9c",
-      "type": "DataFilter"
-    },
-    {
-      "source": "f23c51b4029e1692a3a5",
-      "target": "e12361e10e0001d4cdd1",
-      "type": "DataFilter"
-    },
-    {
-      "source": "e12361e10e0001d4cdd1",
-      "target": "f23c51b4029e1692a3a5",
       "type": "DataFilter"
     }
   ]
